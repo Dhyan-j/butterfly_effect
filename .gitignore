@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.zcode/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
